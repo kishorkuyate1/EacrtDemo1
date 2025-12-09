@@ -1,0 +1,25 @@
+[
+  {
+    "signupName": "kishor",
+    "signupEmail": "kishor0702@gmail.com",
+    "password": "Bank@123",
+	"IVUserN": "kishor0703@gmail.com",
+	"IVUserP": "Bank@111",
+    "day": "10",
+    "month": "March",
+    "year": "1995",
+    "firstName": "kishor",
+    "lastName": "kuyate",
+    "company": "QATech",
+    "address1": "Kanjur Marg",
+    "address2": "Near Station",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "zipcode": "400042",
+    "mobileNumber": "9876543210",
+	"Review":"Product is good",
+	"ProductName":"Madame Top For Women"
+	
+  }
+]

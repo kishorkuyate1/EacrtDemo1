@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests">
+
+	<listeners>
+		<listener class-name="SeleniumFramework2.TestComponents.Listeners" />
+	</listeners>
+
+	<test thread-count="5" name="SC001_Test">
+		<classes>
+			<class name="SeleniumFramework2.Tests.SC001" />
+		</classes>
+	</test>
+
+	<test thread-count="5" name="SC002_Test">
+		<classes>
+			<class name="SeleniumFramework2.Tests.SC002" />
+		</classes>
+	</test>
+
+	<test thread-count="5" name="SC003_Test">
+		<classes>
+			<class name="SeleniumFramework2.Tests.SC003" />
+		</classes>
+	</test>
+	
+	<test thread-count="5" name="SC004_Test">
+		<classes>
+			<class name="SeleniumFramework2.Tests.SC004" />
+		</classes>
+	</test>
+	
+	<test thread-count="5" name="SC005_Test">
+		<classes>
+			<class name="SeleniumFramework2.Tests.SC005" />
+		</classes>
+	</test>
+
+</suite>

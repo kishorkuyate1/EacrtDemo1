@@ -1,0 +1,13 @@
+SeleniumFramework2\resources\ExtentReporterNG.class
+SeleniumFramework2\pageobjects\ECLandingPage.class
+SeleniumFramework2\pageobjects\NewACConfirmation.class
+SeleniumFramework2\pageobjects\CartPage.class
+SeleniumFramework2\pageobjects\ContactUSPage.class
+SeleniumFramework2\pageobjects\NewUserRegistration.class
+SeleniumFramework2\AbstractComponents\AbstractComponents.class
+SeleniumFramework2\pageobjects\HomePage.class
+SeleniumFramework2\pageobjects\ViewProductPage.class
+SeleniumFramework2\pageobjects\ShopingCartPage.class
+SeleniumFramework2\pageobjects\PaymentCompled.class
+SeleniumFramework2\pageobjects\CheckOutPage.class
+SeleniumFramework2\pageobjects\PaymentPage.class
