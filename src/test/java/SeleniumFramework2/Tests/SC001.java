@@ -27,7 +27,8 @@ public class SC001 extends BaseTests {
                 input.get("firstName"), input.get("lastName"), input.get("company"),
                 input.get("address1"), input.get("address2"), input.get("country"),
                 input.get("state"), input.get("city"), input.get("zipcode"),
-                input.get("mobileNumber")
+                input.get("mobileNumber");
+                System.out.println("Hellow");
         );
 
         NewACConfirmation newACConfirmation = new NewACConfirmation(driver);
